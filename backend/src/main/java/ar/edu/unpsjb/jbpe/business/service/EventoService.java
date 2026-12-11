@@ -136,7 +136,7 @@ public class EventoService {
         eventoTrasplanteToSave.setEvento(eventoBase);
 
         eventoTrasplanteToSave.setSectorInicial(sectorRepository.getReferenceById(aEventoTrasplanteCreateDTO.getSectorInicialId()));
-        eventoTrasplanteToSave.setTrasplantadoPor(personaRepository.getReferenceById(aEventoTrasplanteCreateDTO.getRealizadoPorId()));
+        eventoTrasplanteToSave.setTrasplantadoPor(personaRepository.getReferenceById(aEventoTrasplanteCreateDTO.getTrasplantadoPorId()));
         if (aEventoTrasplanteCreateDTO.getComoFuePlantadoEnPredio() != null) {
             eventoTrasplanteToSave.setComoFuePlantadoEnPredio(aEventoTrasplanteCreateDTO.getComoFuePlantadoEnPredio());
         }
