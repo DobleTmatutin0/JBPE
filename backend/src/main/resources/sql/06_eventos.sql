@@ -118,3 +118,7 @@ WHERE tipo_evento = 'trasplante';
 CREATE UNIQUE INDEX unq_evento_accesion_por_ejemplar
 ON m03.evento (ejemplar_id)
 WHERE tipo_evento = 'accesion';
+
+CREATE UNIQUE INDEX unq_evento_desaccesion_por_ejemplar
+ON m03.evento (ejemplar_id)
+WHERE tipo_evento = 'desaccesion';
